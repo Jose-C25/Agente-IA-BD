@@ -1,0 +1,10 @@
+streamlit
+sqlalchemy
+faiss-cpu
+sentence-transformers
+apscheduler
+huggingface_hub
+pandas
+uvicorn
+fastapi
+requests
